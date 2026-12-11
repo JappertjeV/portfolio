@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { FadeIn } from "./FadeIn";
-import { Mail, Linkedin, Github, ArrowRight } from "lucide-react";
+import { Linkedin, Github, ArrowRight } from "lucide-react";
 
 export async function Contact() {
   const t = await getTranslations("contact");
@@ -28,24 +28,6 @@ export async function Contact() {
           <div className="flex flex-col gap-4">
             <FadeIn delay={0.15}>
               <a
-                href="mailto:REMOVED"
-                className="group flex items-center justify-between p-5 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-indigo-500/50 hover:bg-zinc-900/80 transition-all duration-300"
-              >
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-lg bg-indigo-500/10 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors">
-                    <Mail size={20} className="text-indigo-400" />
-                  </div>
-                  <div>
-                    <p className="text-zinc-200 font-medium text-sm">{t("email")}</p>
-                    <p className="text-zinc-500 text-xs mt-0.5">REMOVED</p>
-                  </div>
-                </div>
-                <ArrowRight size={16} className="text-zinc-600 group-hover:text-indigo-400 group-hover:translate-x-1 transition-all" />
-              </a>
-            </FadeIn>
-
-            <FadeIn delay={0.2}>
-              <a
                 href="https://www.linkedin.com/in/jasper-veldhuizen-bb10a3278/"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -64,7 +46,7 @@ export async function Contact() {
               </a>
             </FadeIn>
 
-            <FadeIn delay={0.25}>
+            <FadeIn delay={0.2}>
               <a
                 href="https://github.com/JappertjeV"
                 target="_blank"
