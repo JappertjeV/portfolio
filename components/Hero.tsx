@@ -106,13 +106,6 @@ export function Hero() {
           >
             <Linkedin size={20} />
           </a>
-          <a
-            href="mailto:jasperveldhuizen@icloud.com"
-            className="p-2 rounded-md hover:text-zinc-200 hover:bg-zinc-800 transition-colors"
-            aria-label="Email"
-          >
-            <Mail size={20} />
-          </a>
         </motion.div>
       </div>
 
